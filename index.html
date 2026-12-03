@@ -111,6 +111,15 @@ kbd{font:11px ui-monospace,Menlo,monospace;background:#f2ece2;border:1px solid v
 #toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;
   padding:8px 16px;border-radius:8px;opacity:0;transition:.25s;pointer-events:none;z-index:10}
 #toast.show{opacity:1;transform:translateX(-50%)}
+#ghSave.dirty::after{content:"•";margin-left:3px;color:#ffe6b8}
+#ghModal .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+#ghModal .btn.primary:hover{background:#9f5530}
+#ghModal{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(30,28,25,.42);padding:16px}
+#ghModal.show{display:flex}
+.gh-box{width:min(450px,100%);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 16px 48px rgba(30,24,18,.22)}
+.gh-box h3{margin:0 0 10px;font-size:15px}
+.gh-tip{margin:10px 0 12px;padding:10px 12px;border-radius:8px;background:#faf6ef;border:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.6}
+.gh-tip a{color:var(--accent)}
 /* ---------- 2D / 3D 切换 ---------- */
 .seg{position:relative;padding:3px}
 .seg .btn{position:relative;z-index:1;width:82px;transition:color .45s}
@@ -293,8 +302,11 @@ main.drawer-panel #fab{opacity:0;visibility:hidden}
       <button class="btn chip" data-lang="en" title="English">EN</button>
     </div>
     <button class="btn" id="fullscreen" title="全屏 (Shift+F)" style="border:1px solid var(--line);background:#fff">⛶ 全屏</button>
+    <button class="btn primary" id="ghSave" title="直接保存到 GitHub 仓库 (Ctrl/⌘+S)" data-en-title="Save directly to GitHub (Ctrl/⌘+S)" data-en="☁ Save">☁ 保存</button>
     <details class="menu"><summary class="btn" data-en="File ▾">文件 ▾</summary>
       <div class="menu-pop">
+        <button class="btn" id="ghPull" data-en="Pull from GitHub">从 GitHub 拉取最新</button>
+        <button class="btn" id="ghCfgBtn" data-en="GitHub Sync Settings">GitHub 同步设置</button>
         <button class="btn" id="exportPng" data-en="Export image">导出图片</button>
         <button class="btn" id="exportJson" data-en="Export plan JSON">导出方案 JSON</button>
         <button class="btn" id="importJson" data-en="Import plan">导入方案</button>
@@ -350,6 +362,24 @@ main.drawer-panel #fab{opacity:0;visibility:hidden}
   </footer>
 </div>
 <div id="toast"></div>
+<div id="ghModal">
+  <div class="gh-box">
+    <h3 data-en="GitHub Cloud Sync Settings">GitHub 云端同步设置</h3>
+    <div class="form">
+      <label class="full"><span data-en="Repository (owner/repo)">仓库（owner/repo）</span><input id="ghRepo" placeholder="kangkang4468/my-floorplan-3d"></label>
+      <label><span data-en="Branch">分支</span><input id="ghBranch" placeholder="main"></label>
+      <label><span data-en="Plan file path">方案文件路径</span><input id="ghPath" placeholder="plan.json"></label>
+      <label class="full"><span data-en="GitHub Fine-grained Token (stored locally only)">GitHub 令牌 Token（仅保存在当前浏览器本地）</span><input type="password" id="ghToken" placeholder="github_pat_..." autocomplete="off"></label>
+    </div>
+    <div class="gh-tip" id="ghTip"></div>
+    <div class="actions">
+      <button class="btn primary" id="ghCfgSavePush" data-en="Save & Upload Now">保存设置并上传</button>
+      <button class="btn" id="ghCfgSave" data-en="Save Settings">仅保存设置</button>
+      <button class="btn danger" id="ghCfgClear" data-en="Clear Token">清除 Token</button>
+      <button class="btn" id="ghCfgCancel" data-en="Cancel">取消</button>
+    </div>
+  </div>
+</div>
 
 <script>
 /* ======================= 多语言（中文 / English，默认中文） ======================= */
@@ -358,7 +388,7 @@ const LANGS = ['zh', 'zht', 'en'];             // 简体 / 繁體（台湾用字
 let LANG = (() => { try { const l = localStorage.getItem(LANG_KEY); return LANGS.includes(l) ? l : 'zh'; } catch(e) { return 'zh'; } })();
 // 简 → 繁：先按词替换一字多义的字，再逐字查表（表由 OpenCC s2tw 按本页用到的字生成）
 const S2T_PHRASES = [['布置','佈置'],['布局','佈局'],['台面','檯面'],['复制','複製']];
-const S2T = new Map(('与與两兩个個为為书書于於仅僅从從价價会會传傳体體余餘侧側倾傾储儲儿兒关關内內写寫净淨准準击擊则則刚剛删刪制製办辦动動势勢区區单單占佔卧臥卫衛厅廳历歷压壓厨廚双雙发發变變叶葉后後吗嗎听聽启啟哑啞围圍图圖圆圓场場坐座块塊垫墊墙牆处處备備复復头頭妆妝婴嬰实實宽寬对對导導层層屉屜属屬岛島带帶干乾并並库庫应應开開当當径徑态態总總悬懸懒懶户戶护護拟擬择擇挂掛挡擋挤擠损損换換据據摆擺摇搖撑撐数數无無时時显顯暂暫机機杂雜杆桿条條来來松鬆构構柜櫃标標栈棧栏欄样樣梁樑棱稜椭橢横橫橱櫥气氣没沒注註浅淺测測浏瀏游遊滚滾满滿灯燈灵靈点點热熱状狀独獨环環现現电電画畫监監盖蓋盘盤砖磚确確离離积積称稱竖豎筑築签籤类類约約级級线線结結绕繞绘繪给給统統继繼绿綠缀綴编編缝縫缩縮网網联聯脚腳获獲虚虛装裝见見视視览覽触觸计計认認让讓议議记記设設识識译譯该該语語请請读讀调調负負败敗质質贴貼赶趕转轉轮輪软軟轴軸轻輕载載较較辅輔辑輯边邊过過这這进進远遠适適选選邻鄰里裡针針钢鋼钮鈕铰鉸铺鋪销銷锁鎖键鍵镜鏡长長门門闭閉闲閒间間阅閱阳陽阴陰阶階随隨隐隱静靜页頁顶頂项項顺順颜顏飘飄飞飛马馬鸟鳥齐齊龙龍东東楼樓').match(/../gu).map(p => [...p]));
+const S2T = new Map(('与與两兩个個为為书書于於仅僅从從价價会會传傳体體余餘侧側倾傾储儲儿兒关關内內写寫净淨准準击擊则則刚剛删刪制製办辦动動势勢区區单單占佔卧臥卫衛厅廳历歷压壓厨廚双雙发發变變叶葉后後吗嗎听聽启啟哑啞围圍图圖圆圓场場坐座块塊垫墊墙牆处處备備复復头頭妆妝婴嬰实實宽寬对對导導层層屉屜属屬岛島带帶干乾并並库庫应應开開当當径徑态態总總悬懸懒懶户戶护護拟擬择擇挂掛挡擋挤擠损損换換据據摆擺摇搖撑撐数數无無时時显顯暂暫机機杂雜杆桿条條来來松鬆构構柜櫃标標栈棧栏欄样樣梁樑棱稜椭橢横橫橱櫥气氣没沒注註浅淺测測浏瀏游遊滚滾满滿灯燈灵靈点點热熱状狀独獨环環现現电電画畫监監盖蓋盘盤砖磚确確离離积積称稱竖豎筑築签籤类類约約级級线線结結绕繞绘繪给給统統继繼绿綠缀綴编編缝縫缩縮网網联聯脚腳获獲虚虛装裝见見视視览覽触觸计計认認让讓议議记記设設识識译譯该該语語请請读讀调調负負败敗质質贴貼赶趕转轉轮輪软軟轴軸轻輕载載较較辅輔辑輯边邊过過这這进進远遠适適选選邻鄰里裡针針钢鋼钮鈕铰鉸铺鋪销銷锁鎖键鍵镜鏡长長门門闭閉闲閒间間阅閱阳陽阴陰阶階随隨隐隱静靜页頁顶頂项項顺順颜顏飘飄飞飛马馬鸟鳥齐齊龙龍东東楼樓云雲仓倉钥鑰权權').match(/../gu).map(p => [...p]));
 const s2t = s => S2T_PHRASES.reduce((a, [f, t]) => a.replaceAll(f, t), s).replace(/[\u3400-\u9fff]/g, c => S2T.get(c) || c);
 const tr = (zh, en) => LANG === 'en' ? en : LANG === 'zht' ? s2t(zh) : zh;
 // 内置的房间 / 材料 / 家具名称存的是中文；英文界面下显示译名，用户自己改过的名称原样显示
@@ -639,7 +669,7 @@ function defaultFurniture(){
 
 function defaultState(){
   const rooms = {}; ROOMS.forEach(r => rooms[r.id] = {name:r.name, mat:r.mat});
-  return {furniture:defaultFurniture(), rooms, demolished:[], measures:[]};
+  return {furniture:defaultFurniture(), rooms, demolished:[], measures:[], savedAt:0};
 }
 
 const STORE = 'huxing-design-140x2-floor-v1';
@@ -651,6 +681,7 @@ function fixState(s){
   const d = defaultState();
   s.rooms = Object.assign(d.rooms, s.rooms || {});
   s.demolished = s.demolished || []; s.measures = s.measures || [];
+  s.savedAt = s.savedAt || 0;
   return s;
 }
 
@@ -696,8 +727,9 @@ let view = {x0:0, y0:0, s:.06};
 const undoStack = [], redoStack = [];
 
 function save(){ try { localStorage.setItem(STORE, JSON.stringify(state)); } catch(e) {} }
+function markDirty(on){ $('#ghSave')?.classList.toggle('dirty', !!on); }
 const snap = () => JSON.stringify(state);
-function commit(before){ undoStack.push(before); if (undoStack.length > 150) undoStack.shift(); redoStack.length = 0; save(); }
+function commit(before){ undoStack.push(before); if (undoStack.length > 150) undoStack.shift(); redoStack.length = 0; state.savedAt = Date.now(); markDirty(true); save(); }
 function mutate(fn){ const b = snap(); fn(); commit(b); renderAll(); }
 function undo(){ if (!undoStack.length) return toast(tr('没有可撤销的操作', 'Nothing to undo')); redoStack.push(snap()); state = JSON.parse(undoStack.pop()); validateSel(); save(); renderAll(); }
 function redo(){ if (!redoStack.length) return; undoStack.push(snap()); state = JSON.parse(redoStack.pop()); validateSel(); save(); renderAll(); }
@@ -1459,6 +1491,7 @@ document.addEventListener('keydown', e => {
   if (mod && k === 'z'){ e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
   if (mod && k === 'y'){ e.preventDefault(); redo(); return; }
   if (mod && k === 'd'){ e.preventDefault(); duplicateSel(); return; }
+  if (mod && k === 's'){ e.preventDefault(); saveToGitHub(); return; }
   if (mod) return;
   if (k === '[' || k === ']'){ drawer(k === '[' ? 'lib' : 'panel'); return; }
   if (k === 'f' && e.shiftKey){ toggleFullscreen(); return; }
@@ -1566,6 +1599,115 @@ function exportPNG(){
   img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(clone));
 }
 
+/* ======================= GitHub 云端保存 / 自动同步 ======================= */
+const GH_KEY = 'huxing-gh-cfg-v1';
+const GH_DEF = {repo:'kangkang4468/my-floorplan-3d', branch:'main', path:'plan.json', token:''};
+const b64Enc = s => { const b = new TextEncoder().encode(s); let r = ''; for (let i = 0; i < b.length; i++) r += String.fromCharCode(b[i]); return btoa(r); };
+const b64Dec = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')), c => c.charCodeAt(0)));
+function loadGhCfg(){
+  try { return Object.assign({}, GH_DEF, JSON.parse(localStorage.getItem(GH_KEY)) || {}); } catch(e) { return {...GH_DEF}; }
+}
+function saveGhCfg(c){ try { localStorage.setItem(GH_KEY, JSON.stringify(c)); } catch(e) {} }
+function ghApiUrl(c){
+  const path = c.path.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+  return `https://api.github.com/repos/${c.repo.trim()}/contents/${path}`;
+}
+function renderGhTip(){
+  const el = $('#ghTip'); if (!el) return;
+  el.innerHTML = tr(
+    '获取令牌：<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">点击前往 GitHub 生成 Fine-grained Token ↗</a><br>1. Repository access 选 <b>Only select repositories</b> → 选本仓库<br>2. Permissions → Repository permissions → <b>Contents</b> 设为 <b>Read and write</b><br>3. Token 仅保存在当前浏览器本地，不会上传到仓库；家人查看网页无需 Token。',
+    'Get token: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a GitHub Fine-grained Token ↗</a><br>1. Set Repository access to <b>Only select repositories</b> → select this repo<br>2. Under Repository permissions, set <b>Contents</b> to <b>Read and write</b><br>3. Stored locally in your browser only — never pushed to GitHub. Viewers need no token.'
+  );
+}
+function openGhModal(){
+  const c = loadGhCfg();
+  $('#ghRepo').value = c.repo; $('#ghBranch').value = c.branch; $('#ghPath').value = c.path; $('#ghToken').value = c.token;
+  renderGhTip(); $('#ghModal').classList.add('show');
+}
+function closeGhModal(){ $('#ghModal').classList.remove('show'); }
+function saveModalCfg(){
+  const c = {
+    repo: $('#ghRepo').value.trim() || GH_DEF.repo,
+    branch: $('#ghBranch').value.trim() || GH_DEF.branch,
+    path: $('#ghPath').value.trim().replace(/^\/+/, '') || GH_DEF.path,
+    token: $('#ghToken').value.trim(),
+  };
+  saveGhCfg(c); return c;
+}
+let ghBusy = false;
+async function saveToGitHub(retry = false){
+  if (ghBusy) return;
+  const cfg = loadGhCfg();
+  if (!cfg.token){ openGhModal(); return toast(tr('请先填写 GitHub Token（仅需配置一次）', 'Enter your GitHub Token first (one-time setup)')); }
+  const btn = $('#ghSave');
+  ghBusy = true; btn.disabled = true; btn.textContent = tr('保存中…', 'Saving…');
+  try {
+    state.savedAt = Date.now(); save();
+    const hdr = {Accept:'application/vnd.github+json', Authorization:`Bearer ${cfg.token}`};
+    let sha;
+    const getRes = await fetch(`${ghApiUrl(cfg)}?ref=${encodeURIComponent(cfg.branch)}`, {headers:hdr, cache:'no-store'});
+    if (getRes.ok){ sha = (await getRes.json()).sha; }
+    else if (getRes.status === 401 || getRes.status === 403){ openGhModal(); return toast(tr('Token 无效或缺少 Contents 写权限，请检查设置', 'Invalid token or missing Contents write permission')); }
+    else if (getRes.status !== 404){ throw new Error('HTTP ' + getRes.status); }
+
+    const putRes = await fetch(ghApiUrl(cfg), {
+      method: 'PUT',
+      headers: {...hdr, 'Content-Type':'application/json'},
+      body: JSON.stringify({
+        message: 'chore: save floorplan ' + new Date().toLocaleString('zh-CN'),
+        content: b64Enc(JSON.stringify(state, null, 2) + '\n'),
+        branch: cfg.branch,
+        ...(sha ? {sha} : {}),
+      }),
+    });
+    if (putRes.status === 409 && !retry){ ghBusy = false; return saveToGitHub(true); }
+    if (putRes.status === 401 || putRes.status === 403){ openGhModal(); return toast(tr('Token 无效或缺少 Contents 写权限，请检查设置', 'Invalid token or missing Contents write permission')); }
+    if (!putRes.ok){ const err = await putRes.json().catch(() => ({})); throw new Error(err.message || ('HTTP ' + putRes.status)); }
+    markDirty(false);
+    toast(tr('已保存到 GitHub ✓', 'Saved to GitHub ✓'));
+  } catch(e){
+    toast(tr('保存失败：', 'Save failed: ') + (e.message || e));
+  } finally {
+    ghBusy = false; btn.disabled = false; btn.textContent = tr('☁ 保存', '☁ Save');
+  }
+}
+async function pullFromGitHub(silent = false){
+  const cfg = loadGhCfg();
+  let s = null;
+  try {
+    const hdr = {Accept:'application/vnd.github+json', ...(cfg.token ? {Authorization:`Bearer ${cfg.token}`} : {})};
+    const r = await fetch(`${ghApiUrl(cfg)}?ref=${encodeURIComponent(cfg.branch)}`, {headers:hdr, cache:'no-store'});
+    if (r.ok){
+      const d = await r.json();
+      if (d?.content) s = JSON.parse(b64Dec(d.content));
+    }
+  } catch(e) {}
+  if (!s && location.protocol.startsWith('http')){
+    try {
+      const r = await fetch(`./${cfg.path.replace(/^\/+/, '')}?t=${Date.now()}`, {cache:'no-store'});
+      if (r.ok) s = await r.json();
+    } catch(e) {}
+  }
+  if (!s || !Array.isArray(s.furniture)){
+    if (!silent) toast(tr('未在仓库找到有效的方案文件', 'No valid plan file found in repository'));
+    return;
+  }
+  if (silent){
+    const hasLocal = !!localStorage.getItem(STORE);
+    if (!hasLocal || (s.savedAt || 0) > (state.savedAt || 0)){
+      state = fixState(s); ui.sel = null; save(); markDirty(false); renderAll();
+      if ((s.savedAt || 0) > 1) toast(tr('已同步 GitHub 最新方案', 'Synced latest plan from GitHub'));
+    } else if ((state.savedAt || 0) > (s.savedAt || 0)){
+      markDirty(true);
+    }
+    return;
+  }
+  const b = snap();
+  state = fixState(s); ui.sel = null; commit(b);
+  state.savedAt = s.savedAt || Date.now(); save(); markDirty(false); renderAll();
+  toast(tr('已从 GitHub 拉取最新方案', 'Pulled latest plan from GitHub'));
+}
+
 /* ======================= 杂项 ======================= */
 let toastT;
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 1800); }
@@ -1651,6 +1793,14 @@ document.addEventListener('pointerdown', e => { const m = $('details.menu'); if 
 matchMedia('(max-width:1100px)').addEventListener('change', () => drawer(null));
 drawer(null);                                  // 恢复上次的面板收起状态
 $('#exportPng').onclick = exportPNG;
+$('#ghSave').onclick = () => saveToGitHub();
+$('#ghPull').onclick = () => pullFromGitHub(false);
+$('#ghCfgBtn').onclick = openGhModal;
+$('#ghCfgSave').onclick = () => { saveModalCfg(); closeGhModal(); toast(tr('GitHub 同步设置已保存', 'GitHub sync settings saved')); };
+$('#ghCfgSavePush').onclick = () => { saveModalCfg(); closeGhModal(); saveToGitHub(); };
+$('#ghCfgClear').onclick = () => { const c = loadGhCfg(); c.token = ''; saveGhCfg(c); $('#ghToken').value = ''; toast(tr('已清除本地 Token', 'Local token cleared')); };
+$('#ghCfgCancel').onclick = closeGhModal;
+$('#ghModal').onclick = e => { if (e.target.id === 'ghModal') closeGhModal(); };
 $('#exportJson').onclick = () => download(tr('户型装修方案', 'floor-plan-design') + '.json', new Blob([JSON.stringify(state, null, 2)], {type:'application/json'}));
 $('#importJson').onclick = () => $('#fileIn').click();
 $('#fileIn').onchange = e => {
@@ -1674,17 +1824,18 @@ new ResizeObserver(() => {
 
 function setLang(l){
   LANG = l; try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
-  applyStaticLang(); syncFullscreen(); syncModeHint(); syncPaneBtns();
+  applyStaticLang(); syncFullscreen(); syncModeHint(); syncPaneBtns(); renderGhTip();
   buildLib(); renderOpenings(); renderAll();
   $('#tip').textContent = TIPS()[viewMode];
   window.View3D?.relang();
 }
 $('#langSel').onclick = e => { const l = e.target.closest('[data-lang]')?.dataset.lang; if (l && l !== LANG) setLang(l); };
 
-applyStaticLang(); syncFullscreen();
+applyStaticLang(); syncFullscreen(); renderGhTip();
 buildDefs(); buildLib(); renderOpenings(); renderDims();
 $('#tip').textContent = TIPS()['2d'];
 fitView(); renderAll();
+pullFromGitHub(true);
 </script>
 <script type="module">
 /* ============================================================

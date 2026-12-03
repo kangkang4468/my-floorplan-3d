@@ -1,0 +1,1169 @@
+{
+  "furniture": [
+    {
+      "id": "fmx79w0de1",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 1100,
+      "cy": 9800,
+      "w": 1800,
+      "d": 2000,
+      "rot": 270,
+      "color": "#c9d6df"
+    },
+    {
+      "id": "fmx79w0de2",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 300,
+      "cy": 8650,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de3",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 300,
+      "cy": 10950,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de4",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 1200,
+      "cy": 7900,
+      "w": 2200,
+      "d": 600,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de5",
+      "type": "baycushion",
+      "name": "飘窗垫",
+      "cx": 1250,
+      "cy": 12150,
+      "w": 520,
+      "d": 1800,
+      "rot": 90,
+      "color": "#e7dccd"
+    },
+    {
+      "id": "fmx79w0de6",
+      "type": "bathtub",
+      "name": "浴缸",
+      "cx": 450,
+      "cy": 6830,
+      "w": 1140,
+      "d": 700,
+      "rot": 90,
+      "color": "#eef3f6"
+    },
+    {
+      "id": "fmx79w0de7",
+      "type": "toilet",
+      "name": "马桶",
+      "cx": 1150,
+      "cy": 6210,
+      "w": 400,
+      "d": 700,
+      "rot": 0,
+      "color": "#ffffff"
+    },
+    {
+      "id": "fmx79w0de8",
+      "type": "vanity",
+      "name": "浴室柜",
+      "cx": 1850,
+      "cy": 6110,
+      "w": 780,
+      "d": 500,
+      "rot": 0,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de9",
+      "type": "shower",
+      "name": "淋浴区",
+      "cx": 500,
+      "cy": 4475,
+      "w": 800,
+      "d": 950,
+      "rot": 0,
+      "color": "#e4edf2"
+    },
+    {
+      "id": "fmx79w0de10",
+      "type": "toilet",
+      "name": "马桶",
+      "cx": 1100,
+      "cy": 5390,
+      "w": 400,
+      "d": 700,
+      "rot": 180,
+      "color": "#ffffff"
+    },
+    {
+      "id": "fmx79w0de11",
+      "type": "vanity",
+      "name": "浴室柜",
+      "cx": 1850,
+      "cy": 5490,
+      "w": 780,
+      "d": 500,
+      "rot": 180,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de12",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 2025,
+      "cy": 1650,
+      "w": 1500,
+      "d": 2000,
+      "rot": 270,
+      "color": "#e8d5b5"
+    },
+    {
+      "id": "fmx79w0de13",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 1225,
+      "cy": 650,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de14",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 1225,
+      "cy": 2650,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de15",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 1735,
+      "cy": 3500,
+      "w": 1400,
+      "d": 600,
+      "rot": 180,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de16",
+      "type": "cabinet",
+      "name": "储物柜",
+      "cx": 3700,
+      "cy": 4615,
+      "w": 1200,
+      "d": 450,
+      "rot": 90,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de17",
+      "type": "counter",
+      "name": "橱柜台面",
+      "cx": 5675,
+      "cy": 1200,
+      "w": 3100,
+      "d": 600,
+      "rot": 0,
+      "color": "#e9e5de"
+    },
+    {
+      "id": "fmx79w0de18",
+      "type": "counter",
+      "name": "橱柜台面",
+      "cx": 6925,
+      "cy": 2015,
+      "w": 1030,
+      "d": 600,
+      "rot": 90,
+      "color": "#e9e5de"
+    },
+    {
+      "id": "fmx79w0de19",
+      "type": "ksink",
+      "name": "水槽",
+      "cx": 5700,
+      "cy": 1200,
+      "w": 800,
+      "d": 450,
+      "rot": 0,
+      "color": "#e1e6ea"
+    },
+    {
+      "id": "fmx79w0de20",
+      "type": "stove",
+      "name": "燃气灶",
+      "cx": 6925,
+      "cy": 2015,
+      "w": 750,
+      "d": 450,
+      "rot": 90,
+      "color": "#dcdcdc"
+    },
+    {
+      "id": "fmx79w0de21",
+      "type": "fridge",
+      "name": "冰箱",
+      "cx": 6875,
+      "cy": 3050,
+      "w": 700,
+      "d": 700,
+      "rot": 90,
+      "color": "#dfe4e8"
+    },
+    {
+      "id": "fmx79w0de22",
+      "type": "table",
+      "name": "六人餐桌",
+      "cx": 5500,
+      "cy": 4050,
+      "w": 1600,
+      "d": 900,
+      "rot": 90,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de23",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 4780,
+      "cy": 3700,
+      "w": 450,
+      "d": 480,
+      "rot": 270,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de24",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 4780,
+      "cy": 4400,
+      "w": 450,
+      "d": 480,
+      "rot": 270,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de25",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 6220,
+      "cy": 3700,
+      "w": 450,
+      "d": 480,
+      "rot": 90,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de26",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 6220,
+      "cy": 4400,
+      "w": 450,
+      "d": 480,
+      "rot": 90,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de27",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 5500,
+      "cy": 2980,
+      "w": 450,
+      "d": 480,
+      "rot": 0,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de28",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 5500,
+      "cy": 5120,
+      "w": 450,
+      "d": 480,
+      "rot": 180,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de29",
+      "type": "shoecab",
+      "name": "玄关柜",
+      "cx": 8325,
+      "cy": 5090,
+      "w": 1800,
+      "d": 380,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de30",
+      "type": "rug",
+      "name": "地毯",
+      "cx": 5750,
+      "cy": 8550,
+      "w": 2000,
+      "d": 2800,
+      "rot": 0,
+      "color": "#d9cbb8"
+    },
+    {
+      "id": "fmx79w0de31",
+      "type": "tvstand",
+      "name": "电视柜",
+      "cx": 3900,
+      "cy": 8450,
+      "w": 2400,
+      "d": 400,
+      "rot": 270,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de32",
+      "type": "sofa",
+      "name": "三人沙发",
+      "cx": 7400,
+      "cy": 8450,
+      "w": 2600,
+      "d": 900,
+      "rot": 90,
+      "color": "#b7c4b0"
+    },
+    {
+      "id": "fmx79w0de33",
+      "type": "sofa",
+      "name": "双人沙发",
+      "cx": 5950,
+      "cy": 10300,
+      "w": 1700,
+      "d": 850,
+      "rot": 180,
+      "color": "#b7c4b0"
+    },
+    {
+      "id": "fmx79w0de34",
+      "type": "coffeetable",
+      "name": "茶几",
+      "cx": 5750,
+      "cy": 8450,
+      "w": 1300,
+      "d": 650,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de35",
+      "type": "sidetable",
+      "name": "边几",
+      "cx": 7450,
+      "cy": 6850,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#d9c3a3"
+    },
+    {
+      "id": "fmx79w0de36",
+      "type": "sidetable",
+      "name": "边几",
+      "cx": 7450,
+      "cy": 10200,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#d9c3a3"
+    },
+    {
+      "id": "fmx79w0de37",
+      "type": "plant",
+      "name": "绿植",
+      "cx": 4000,
+      "cy": 10600,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#a9c39b"
+    },
+    {
+      "id": "fmx79w0de38",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 10000,
+      "cy": 9450,
+      "w": 1500,
+      "d": 2000,
+      "rot": 90,
+      "color": "#d8c7dc"
+    },
+    {
+      "id": "fmx79w0de39",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 10800,
+      "cy": 8450,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de40",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 10800,
+      "cy": 10450,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de41",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 10025,
+      "cy": 7600,
+      "w": 1900,
+      "d": 600,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de42",
+      "type": "washer",
+      "name": "洗衣机",
+      "cx": 10050,
+      "cy": 12350,
+      "w": 600,
+      "d": 600,
+      "rot": 90,
+      "color": "#e6ebee"
+    },
+    {
+      "id": "fmx79w0de43",
+      "type": "vanity",
+      "name": "洗衣池",
+      "cx": 10050,
+      "cy": 11650,
+      "w": 600,
+      "d": 500,
+      "rot": 90,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de44",
+      "type": "roundtable",
+      "name": "茶桌",
+      "cx": 5000,
+      "cy": 11975,
+      "w": 600,
+      "d": 600,
+      "rot": 0,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de45",
+      "type": "armchair",
+      "name": "休闲椅",
+      "cx": 4250,
+      "cy": 11975,
+      "w": 700,
+      "d": 700,
+      "rot": 270,
+      "color": "#d6b99a"
+    },
+    {
+      "id": "fmx79w0de46",
+      "type": "armchair",
+      "name": "休闲椅",
+      "cx": 5750,
+      "cy": 11975,
+      "w": 700,
+      "d": 700,
+      "rot": 90,
+      "color": "#d6b99a"
+    },
+    {
+      "id": "fmx79w0de47",
+      "type": "plant",
+      "name": "大绿植",
+      "cx": 7500,
+      "cy": 12250,
+      "w": 650,
+      "d": 650,
+      "rot": 0,
+      "color": "#a9c39b"
+    },
+    {
+      "id": "fmx79w0de95",
+      "type": "shoecab",
+      "name": "玄关柜",
+      "cx": 11885,
+      "cy": 3100,
+      "w": 2000,
+      "d": 380,
+      "rot": 90,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de96",
+      "type": "plant",
+      "name": "大绿植",
+      "cx": 11700,
+      "cy": 1550,
+      "w": 600,
+      "d": 600,
+      "rot": 0,
+      "color": "#a9c39b"
+    },
+    {
+      "id": "fmx79w0de48",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 21100,
+      "cy": 9800,
+      "w": 1800,
+      "d": 2000,
+      "rot": 90,
+      "color": "#c9d6df"
+    },
+    {
+      "id": "fmx79w0de49",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 21900,
+      "cy": 8650,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de50",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 21900,
+      "cy": 10950,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de51",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 21000,
+      "cy": 7900,
+      "w": 2200,
+      "d": 600,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de52",
+      "type": "baycushion",
+      "name": "飘窗垫",
+      "cx": 20950,
+      "cy": 12150,
+      "w": 520,
+      "d": 1800,
+      "rot": 270,
+      "color": "#e7dccd"
+    },
+    {
+      "id": "fmx79w0de53",
+      "type": "bathtub",
+      "name": "浴缸",
+      "cx": 21750,
+      "cy": 6830,
+      "w": 1140,
+      "d": 700,
+      "rot": 270,
+      "color": "#eef3f6"
+    },
+    {
+      "id": "fmx79w0de54",
+      "type": "toilet",
+      "name": "马桶",
+      "cx": 21050,
+      "cy": 6210,
+      "w": 400,
+      "d": 700,
+      "rot": 0,
+      "color": "#ffffff"
+    },
+    {
+      "id": "fmx79w0de55",
+      "type": "vanity",
+      "name": "浴室柜",
+      "cx": 20350,
+      "cy": 6110,
+      "w": 780,
+      "d": 500,
+      "rot": 0,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de56",
+      "type": "shower",
+      "name": "淋浴区",
+      "cx": 21700,
+      "cy": 4475,
+      "w": 800,
+      "d": 950,
+      "rot": 0,
+      "color": "#e4edf2"
+    },
+    {
+      "id": "fmx79w0de57",
+      "type": "toilet",
+      "name": "马桶",
+      "cx": 21100,
+      "cy": 5390,
+      "w": 400,
+      "d": 700,
+      "rot": 180,
+      "color": "#ffffff"
+    },
+    {
+      "id": "fmx79w0de58",
+      "type": "vanity",
+      "name": "浴室柜",
+      "cx": 20350,
+      "cy": 5490,
+      "w": 780,
+      "d": 500,
+      "rot": 180,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de59",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 20175,
+      "cy": 1650,
+      "w": 1500,
+      "d": 2000,
+      "rot": 90,
+      "color": "#e8d5b5"
+    },
+    {
+      "id": "fmx79w0de60",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 20975,
+      "cy": 650,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de61",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 20975,
+      "cy": 2650,
+      "w": 450,
+      "d": 400,
+      "rot": 90,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de62",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 20465,
+      "cy": 3500,
+      "w": 1400,
+      "d": 600,
+      "rot": 180,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de63",
+      "type": "cabinet",
+      "name": "储物柜",
+      "cx": 18500,
+      "cy": 4615,
+      "w": 1200,
+      "d": 450,
+      "rot": 270,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de64",
+      "type": "counter",
+      "name": "橱柜台面",
+      "cx": 16525,
+      "cy": 1200,
+      "w": 3100,
+      "d": 600,
+      "rot": 0,
+      "color": "#e9e5de"
+    },
+    {
+      "id": "fmx79w0de65",
+      "type": "counter",
+      "name": "橱柜台面",
+      "cx": 15275,
+      "cy": 2015,
+      "w": 1030,
+      "d": 600,
+      "rot": 270,
+      "color": "#e9e5de"
+    },
+    {
+      "id": "fmx79w0de66",
+      "type": "ksink",
+      "name": "水槽",
+      "cx": 16500,
+      "cy": 1200,
+      "w": 800,
+      "d": 450,
+      "rot": 0,
+      "color": "#e1e6ea"
+    },
+    {
+      "id": "fmx79w0de67",
+      "type": "stove",
+      "name": "燃气灶",
+      "cx": 15275,
+      "cy": 2015,
+      "w": 750,
+      "d": 450,
+      "rot": 270,
+      "color": "#dcdcdc"
+    },
+    {
+      "id": "fmx79w0de68",
+      "type": "fridge",
+      "name": "冰箱",
+      "cx": 15325,
+      "cy": 3050,
+      "w": 700,
+      "d": 700,
+      "rot": 270,
+      "color": "#dfe4e8"
+    },
+    {
+      "id": "fmx79w0de69",
+      "type": "table",
+      "name": "六人餐桌",
+      "cx": 16700,
+      "cy": 4050,
+      "w": 1600,
+      "d": 900,
+      "rot": 270,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de70",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 17420,
+      "cy": 3700,
+      "w": 450,
+      "d": 480,
+      "rot": 90,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de71",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 17420,
+      "cy": 4400,
+      "w": 450,
+      "d": 480,
+      "rot": 90,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de72",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 15980,
+      "cy": 3700,
+      "w": 450,
+      "d": 480,
+      "rot": 270,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de73",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 15980,
+      "cy": 4400,
+      "w": 450,
+      "d": 480,
+      "rot": 270,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de74",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 16700,
+      "cy": 2980,
+      "w": 450,
+      "d": 480,
+      "rot": 0,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de75",
+      "type": "chair",
+      "name": "餐椅",
+      "cx": 16700,
+      "cy": 5120,
+      "w": 450,
+      "d": 480,
+      "rot": 180,
+      "color": "#cfc6b8"
+    },
+    {
+      "id": "fmx79w0de76",
+      "type": "shoecab",
+      "name": "玄关柜",
+      "cx": 13875,
+      "cy": 5090,
+      "w": 1800,
+      "d": 380,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de77",
+      "type": "rug",
+      "name": "地毯",
+      "cx": 16450,
+      "cy": 8550,
+      "w": 2000,
+      "d": 2800,
+      "rot": 0,
+      "color": "#d9cbb8"
+    },
+    {
+      "id": "fmx79w0de78",
+      "type": "tvstand",
+      "name": "电视柜",
+      "cx": 18300,
+      "cy": 8450,
+      "w": 2400,
+      "d": 400,
+      "rot": 90,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de79",
+      "type": "sofa",
+      "name": "三人沙发",
+      "cx": 14800,
+      "cy": 8450,
+      "w": 2600,
+      "d": 900,
+      "rot": 270,
+      "color": "#b7c4b0"
+    },
+    {
+      "id": "fmx79w0de80",
+      "type": "sofa",
+      "name": "双人沙发",
+      "cx": 16250,
+      "cy": 10300,
+      "w": 1700,
+      "d": 850,
+      "rot": 180,
+      "color": "#b7c4b0"
+    },
+    {
+      "id": "fmx79w0de81",
+      "type": "coffeetable",
+      "name": "茶几",
+      "cx": 16450,
+      "cy": 8450,
+      "w": 1300,
+      "d": 650,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de82",
+      "type": "sidetable",
+      "name": "边几",
+      "cx": 14750,
+      "cy": 6850,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#d9c3a3"
+    },
+    {
+      "id": "fmx79w0de83",
+      "type": "sidetable",
+      "name": "边几",
+      "cx": 14750,
+      "cy": 10200,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#d9c3a3"
+    },
+    {
+      "id": "fmx79w0de84",
+      "type": "plant",
+      "name": "绿植",
+      "cx": 18200,
+      "cy": 10600,
+      "w": 500,
+      "d": 500,
+      "rot": 0,
+      "color": "#a9c39b"
+    },
+    {
+      "id": "fmx79w0de85",
+      "type": "bed",
+      "name": "双人床",
+      "cx": 12200,
+      "cy": 9450,
+      "w": 1500,
+      "d": 2000,
+      "rot": 270,
+      "color": "#d8c7dc"
+    },
+    {
+      "id": "fmx79w0de86",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 11400,
+      "cy": 8450,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de87",
+      "type": "nightstand",
+      "name": "床头柜",
+      "cx": 11400,
+      "cy": 10450,
+      "w": 450,
+      "d": 400,
+      "rot": 270,
+      "color": "#e8dccb"
+    },
+    {
+      "id": "fmx79w0de88",
+      "type": "wardrobe",
+      "name": "衣柜",
+      "cx": 12175,
+      "cy": 7600,
+      "w": 1900,
+      "d": 600,
+      "rot": 0,
+      "color": "#efe6d8"
+    },
+    {
+      "id": "fmx79w0de89",
+      "type": "washer",
+      "name": "洗衣机",
+      "cx": 12150,
+      "cy": 12350,
+      "w": 600,
+      "d": 600,
+      "rot": 270,
+      "color": "#e6ebee"
+    },
+    {
+      "id": "fmx79w0de90",
+      "type": "vanity",
+      "name": "洗衣池",
+      "cx": 12150,
+      "cy": 11650,
+      "w": 600,
+      "d": 500,
+      "rot": 270,
+      "color": "#eef1f3"
+    },
+    {
+      "id": "fmx79w0de91",
+      "type": "roundtable",
+      "name": "茶桌",
+      "cx": 17200,
+      "cy": 11975,
+      "w": 600,
+      "d": 600,
+      "rot": 0,
+      "color": "#e2cfb4"
+    },
+    {
+      "id": "fmx79w0de92",
+      "type": "armchair",
+      "name": "休闲椅",
+      "cx": 17950,
+      "cy": 11975,
+      "w": 700,
+      "d": 700,
+      "rot": 90,
+      "color": "#d6b99a"
+    },
+    {
+      "id": "fmx79w0de93",
+      "type": "armchair",
+      "name": "休闲椅",
+      "cx": 16450,
+      "cy": 11975,
+      "w": 700,
+      "d": 700,
+      "rot": 270,
+      "color": "#d6b99a"
+    },
+    {
+      "id": "fmx79w0de94",
+      "type": "plant",
+      "name": "大绿植",
+      "cx": 14700,
+      "cy": 12250,
+      "w": 650,
+      "d": 650,
+      "rot": 0,
+      "color": "#a9c39b"
+    }
+  ],
+  "rooms": {
+    "w_master": {
+      "name": "西·主卧室",
+      "mat": "wood"
+    },
+    "w_mbath": {
+      "name": "西·主卫",
+      "mat": "antislip"
+    },
+    "w_gbath": {
+      "name": "西·客卫",
+      "mat": "antislip"
+    },
+    "w_north": {
+      "name": "西·北卧室",
+      "mat": "wood"
+    },
+    "w_kitchen": {
+      "name": "西·厨房",
+      "mat": "tile600"
+    },
+    "w_dining": {
+      "name": "西·餐厅",
+      "mat": "tile800"
+    },
+    "w_entry": {
+      "name": "西·玄关",
+      "mat": "tile800"
+    },
+    "w_hall": {
+      "name": "西·过道",
+      "mat": "tile800"
+    },
+    "w_living": {
+      "name": "西·客厅",
+      "mat": "tile800"
+    },
+    "w_south": {
+      "name": "西·南卧室",
+      "mat": "wood"
+    },
+    "w_balcony": {
+      "name": "西·南阳台",
+      "mat": "walnut"
+    },
+    "w_bay": {
+      "name": "西·主卧飘窗",
+      "mat": "marble"
+    },
+    "lobby": {
+      "name": "电梯前厅",
+      "mat": "tile800"
+    },
+    "corridor": {
+      "name": "入户楼道",
+      "mat": "tile800"
+    },
+    "e_master": {
+      "name": "东·主卧室",
+      "mat": "wood"
+    },
+    "e_mbath": {
+      "name": "东·主卫",
+      "mat": "antislip"
+    },
+    "e_gbath": {
+      "name": "东·客卫",
+      "mat": "antislip"
+    },
+    "e_north": {
+      "name": "东·北卧室",
+      "mat": "wood"
+    },
+    "e_kitchen": {
+      "name": "东·厨房",
+      "mat": "tile600"
+    },
+    "e_dining": {
+      "name": "东·餐厅",
+      "mat": "tile800"
+    },
+    "e_entry": {
+      "name": "东·玄关",
+      "mat": "tile800"
+    },
+    "e_hall": {
+      "name": "东·过道",
+      "mat": "tile800"
+    },
+    "e_living": {
+      "name": "东·客厅",
+      "mat": "tile800"
+    },
+    "e_south": {
+      "name": "东·南卧室",
+      "mat": "wood"
+    },
+    "e_balcony": {
+      "name": "东·南阳台",
+      "mat": "walnut"
+    },
+    "e_bay": {
+      "name": "东·主卧飘窗",
+      "mat": "marble"
+    }
+  },
+  "demolished": [],
+  "measures": [],
+  "savedAt": 1
+}
